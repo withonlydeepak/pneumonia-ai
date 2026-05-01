@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    height: 100vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 70% 50%, rgba(0,255,255,0.15), transparent 40%),
+        radial-gradient(circle at 80% 60%, rgba(168,85,247,0.15), transparent 40%),
+        linear-gradient(120deg, #020617, #0f172a);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    color: #94a3b8;
+}
+
+.nav-links .active {
+    color: #00f5ff;
+}
+
+.logout {
+    padding: 8px 16px;
+    border-radius: 10px;
+    background: transparent;
+    border: 1px solid #a855f7;
+    color: white;
+}
+
+/* MAIN */
+.main {
+    height: calc(100vh - 80px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    margin-bottom: 15px;
+    font-size: 34px;
+}
+
+/* RESULT WRAPPER */
+.result-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* CARDS */
+.card {
+    padding: 15px;
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(0,255,255,0.2);
+
+    box-shadow:
+        0 0 20px rgba(0,255,255,0.15),
+        0 0 40px rgba(168,85,247,0.1);
+}
+
+/* IMAGE */
+.image-card img {
+    width: 260px;
+    border-radius: 12px;
+}
+
+.image-card p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* HEATMAP */
+/* 🔥 MAKE HEATMAP SAME SIZE AS ORIGINAL IMAGE */
+.heatmap-card {
+    width: auto !important;
+    height: auto !important;
+}
+
+/* MATCH EXACT IMAGE SIZE */
+.heatmap-card img {
+    width: 260px;       /* same as .image-card img */
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* SCALE */
+.scale {
+    text-align: center;
+}
+
+.bar {
+    width: 12px;
+    height: 160px;
+    margin: 10px auto;
+    border-radius: 10px;
+
+    background: linear-gradient(to top, blue, green, yellow, red);
+}
+
+/* RESULT CARD */
+.result-card {
+    margin-top: 25px;
+
+    width: 600px;
+    padding: 20px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 16px;
+
+    background: rgba(255,0,100,0.08);
+    border: 1px solid rgba(255,0,100,0.4);
+
+    box-shadow: 0 0 30px rgba(255,0,100,0.4);
+}
+
+/* LEFT */
+.left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon {
+    font-size: 30px;
+}
+
+/* TEXT */
+.label {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+h2 {
+    font-size: 22px;
+}

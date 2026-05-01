@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LungAI - Result</title>
+    <link rel="stylesheet" href="stylere.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">🫁 LungAI</div>
+
+    <div class="nav-links">
+        <a>Home</a>
+        <a class="active">Dashboard</a>
+        <a>History</a>
+        <a>How It Works</a>
+        <a>Profile</a>
+    </div>
+
+    <button class="logout">Logout</button>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+    <h1>Analysis Result</h1>
+
+    <div class="result-wrapper">
+
+        <!-- LEFT IMAGE -->
+        <div class="card image-card">
+            <img id="xrayImage">
+            <p>Original X-ray</p>
+        </div>
+
+        <!-- HEATMAP -->
+        <div class="card heatmap-card">
+    <img id="heatmapImage">
+    <p>AI Heatmap</p>
+</div>
+
+        <!-- SCALE -->
+        <div class="scale">
+            <span>High</span>
+            <div class="bar"></div>
+            <span>Low</span>
+        </div>
+
+    </div>
+
+    <!-- RESULT CARD -->
+    <div id="resultCard" class="result-card">
+
+        <div class="left">
+            <div class="icon">🫁</div>
+            <div>
+                <p class="label">AI Prediction</p>
+                <h2 id="prediction">Pneumonia Detected</h2>
+            </div>
+        </div>
+
+        <div class="right">
+            <p class="label">Confidence Score</p>
+            <h2 id="confidence">92.45%</h2>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script1.js"></script>
+
+</body>
+</html>

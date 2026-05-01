@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload X-ray</title>
+    <link rel="stylesheet" href="styleup.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">🫁 LungAI</div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a class="active">Dashboard</a>
+        <a href="#">History</a>
+        <a href="#">How It Works</a>
+        <a href="#">Profile</a>
+    </div>
+
+    <button class="logout">Logout</button>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="steps">
+        <h3>How It Works</h3>
+
+        <div class="step">
+            <span>1</span>
+            <div>
+                <h4>Upload</h4>
+                <p>Upload your chest X-ray image</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <span>2</span>
+            <div>
+                <h4>Analyze</h4>
+                <p>AI analyzes the image</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <span>3</span>
+            <div>
+                <h4>Result</h4>
+                <p>Get prediction & report</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="upload-section">
+
+        <h2>Upload X-ray</h2>
+        <p class="subtitle">Upload a clear chest X-ray image for analysis</p>
+
+        <!-- UPLOAD BOX -->
+        <div class="upload-box" onclick="fileInput.click()">
+            <input type="file" id="fileInput" hidden>
+
+            <div class="upload-icon">☁</div>
+            <p>Drag & Drop your X-ray image here</p>
+            <p class="or">or</p>
+
+            <button class="browse-btn">Browse Files</button>
+            <p class="formats">Supports: JPG, PNG (Max 10MB)</p>
+        </div>
+
+        <!-- PREVIEW -->
+        <img id="previewImage" class="preview hidden">
+
+    </div>
+
+</div>
+
+<!-- LOADING -->
+<div id="loadingOverlay" class="loading hidden">
+    <div class="loader-line"></div>
+    <p>AI is analyzing...</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
